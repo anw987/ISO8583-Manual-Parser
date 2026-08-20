@@ -1,0 +1,11 @@
+# Ignore Maven/Gradle build outputs
+target/
+build/
+dist/
+
+# Ignore NetBeans specific files
+nbproject/
+nbbuild/
+nbdist/
+.nb-gradle/
+nbactions.xml
